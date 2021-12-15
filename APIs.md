@@ -13,11 +13,11 @@
 |------|---|---|---|---|
 |피드 저장|POST|/feed|{"title": "string", "content": "string", "tags": "string", "username": "string", "image": "string"}|result: 200 OK|
 |피드 전체조회|GET|/feed/list|-|result: 200 OK{"createdAt": "string", "modifiedAt": "string", "id": "int", "title": "string", "content": "string", "tags": "string", "imageUrl": "string", "username": "string", comments[...], tags[...], user User{...}}|
-|피드 상세조회|GET|/feed/{id}|feed_id|feed_id|
-|피드 수정하기|PUT|/feed/{id}|feed_id|feed_id|
+|피드 상세조회|GET|/feed/{id}|{"feed_id": "string"}|result: 200 OK{"createdAt": "string", "modifiedAt": "string", "id": "int", "title": "string", "content": "string", "tags": "string", "imageUrl": "string", "username": "string", comments[...], tags[...], user User{...}}|
+|피드 수정하기|PUT|/feed/{id}|{"title": "string", "content": "string", "tags": "string", "username": "string", "image": "string"}|result: 200 OK|
+|피드 삭제하기|DELETE|/feed/{id}|{"feed_id": "string"}|result: 200 OK|
 
 📂 QnA
-
 |기능명|Method|URL|Request|Response|
 |------|---|---|---|---|
 |게시판 작성|POST|/qna|제목, 내용, 사용자명|작성날짜, 수정날짜, id, 제목, 내용, 사용자명, 댓글|
