@@ -20,11 +20,11 @@
 📂 QnA
 |기능명|Method|URL|Request|Response|
 |------|---|---|---|---|
-|게시판 작성|POST|/qna|제목, 내용, 사용자명|작성날짜, 수정날짜, id, 제목, 내용, 사용자명, 댓글|
-|게시판 전체조회|GET|/qna|작성날짜, 수정날짜, id, 제목, 내용, 사용자명, 댓글|
-|게시판 상세조회|GET|/qna/{id}|id|작성날짜, 수정날짜, id, 제목, 내용, 사용자명, 댓글|
-|게시판 수정하기|PUT|/qna/{id}|작성날짜, 수정날짜, id, 제목, 내용, 사용자명, 댓글|
-|게시판 삭제하기|DELETE|/qna/{id}|id|id|
+|게시판 작성|POST|/qna|{"title": "string", "content": "string", "username": "string"}|result: 200 OK|
+|게시판 전체조회|GET|/qna|-|result: 200 OK{"createdAt": "string", "modifiedAt": "string", "id": "int", "title": "string", "content": "string", "username": "string", comments[...], user User{...}}|
+|게시판 상세조회|GET|/qna/{id}|{"qna_id": "string"}|result: 200 OK{"createdAt": "string", "modifiedAt": "string", "id": "int", "title": "string", "content": "string", "username": "string", comments[...], user User{...}}|
+|게시판 수정하기|PUT|/qna/{id}|{"title": "string", "content": "string", "username": "string"}|result: 200 OK|
+|게시판 삭제하기|DELETE|/qna/{id}|{"qna_id": "string"}|result: 200 OK|
 
 ***
 
