@@ -4,7 +4,7 @@
 |기능|Method|URL|Request|Response|
 |------|---|---|---|---|
 |회원가입|POST|/signup|{"username": "string", "password": "string", "email": "string", "admin": true, "adminToken": "string"}|result: 200 OK|
-|중복ID확인|POST|/checkSignup|{"id": "string"}|result: 200 OK|
+|중복ID확인|POST|/user/availability|{"id": "string"}|result: 200 OK|
 |로그인|POST|/login|{"username": "string", "password": "string", "nickname": "string", "imgUrl": "string"}|result: 200 OK|
 |카카오로그인|POST|/login/kakao|{"token": "string"}|result: 200 OK|
 
