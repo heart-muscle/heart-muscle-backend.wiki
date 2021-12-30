@@ -32,7 +32,8 @@
 
 ### ERD
 
-![Uploading 스크린샷 2021-12-28 오후 5.25.25.png…]()
+<img width="888" alt="스크린샷 2021-12-28 오후 5 25 25" src="https://user-images.githubusercontent.com/90806892/147730451-41f4a827-2800-44c6-a204-653b73e7567a.png">
+
 
 > 
 ***
