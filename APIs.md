@@ -32,7 +32,7 @@
 
 ### ERD
 
-![QuickDBD-heart-muscle](https://user-images.githubusercontent.com/90806892/144955936-601cb4b4-fe31-46d4-9627-804ba32a2b71.png)
+![Uploading 스크린샷 2021-12-28 오후 5.25.25.png…]()
 
 > 
 ***
